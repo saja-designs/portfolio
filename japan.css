@@ -24,7 +24,7 @@ body {
 }
 
 .logo img {
-  width: 140px;
+  width: 150px;
   transition: opacity 0.3s ease;
 }
 
@@ -222,7 +222,7 @@ margin-left: auto;
 }
 
 .footer-brand img {
-  width: 90px;
+  width: 120px;
   height: auto;
   display: block;
   margin-bottom: 15px;
@@ -266,7 +266,7 @@ margin-left: auto;
   }
 
   .logo img {
-    width: 90px;
+    width: 120px;
   }
 
   .site-nav {
